@@ -1,16 +1,31 @@
-# SENTINEL – Real-Time Drowning Detection System
+# SENTINEL Pool — AI-Assisted Pool Safety Research
 
-SENTINEL is a computer vision based surveillance system designed to detect and track swimmers and identify potential drowning situations in real time.
+**Status:** Research and development in progress.
 
-## Features
-- Real-time swimmer detection using YOLOv8
-- Multi-object tracking (BoT-SORT)
-- Custom dataset training (20,000+ labeled images)
-- Video analytics with OpenCV
-- Optimized for edge devices and low GPU usage
+SENTINEL Pool is an AI-assisted pool safety research project exploring computer vision techniques for swimmer detection, tracking, and potential drowning-risk analysis.
 
-## Tech Stack
-Python, PyTorch, OpenCV, YOLOv8, Deep Learning
+The project aims to support lifeguards through intelligent video analysis, rather than replace human supervision.
 
-## Notes
-This repository contains demo components and example scripts only. Full project code is private.
+## Research Areas
+
+- Swimmer detection using YOLOv8 and PyTorch
+- Multi-object tracking with BoT-SORT
+- Video processing using OpenCV
+- Dataset annotation and model evaluation
+- Temporal risk analysis and alert verification
+
+## Technologies
+
+Python, PyTorch, YOLOv8, OpenCV, Computer Vision, Deep Learning
+
+## Public Repository
+
+This repository currently contains a simplified demonstration script.
+
+The complete detection and risk-analysis pipeline, research datasets, trained models, and experimental results are kept private.
+
+The public demo does not represent a fully validated drowning-detection system.
+
+## Development Status
+
+The project is under active research and development. Model performance, reliability, and real-world operating conditions require further validation.
